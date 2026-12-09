@@ -4,7 +4,7 @@
 
 ## 下载
 
-从 [最新版本 Release](https://github.com/shisanliuli/SCUM-Clothing-No-Damage/releases/latest) 下载 `SCUM_服饰无损坏补丁_社区分发.zip`。压缩包内含中文命名的 PAK 和中文安装说明。
+从[最新版本 Release](https://github.com/shisanliuli/SCUM-Clothing-No-Damage/releases/latest)下载 `SCUM_Clothing_No_Damage_v1.0.0.zip`。压缩包内含中文命名的 PAK 和中文安装说明。
 
 ## 安装
 
